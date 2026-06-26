@@ -57,6 +57,11 @@
 |--------|----------|-----------|
 | ![aiming](צילום%20מסך%202026-06-26%20ב-21.54.40.png) | ![rolling](צילום%20מסך%202026-06-26%20ב-21.55.25.png) | ![scorecard](צילום%20מסך%202026-06-26%20ב-21.56.15.png) |
 
+## External Assets / Libraries
+- [THREE.js r128](https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js) — loaded via CDN, used for all 3D rendering
+- `src/OrbitControls.js` — vendored directly from the THREE.js r128 examples (no modifications)
+- No external 3D models, textures, or audio — all geometry is procedural
+
 ## Technical Details
 - Built with THREE.js r128 (loaded via CDN)
 - Hand-written physics — no external physics engine (no cannon-es, ammo.js, etc.)
